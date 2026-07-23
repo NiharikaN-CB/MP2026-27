@@ -2,7 +2,7 @@
 
 # MP2026-27
 
-This repository contains my research work for my Master's project on
+This repository contains my research work for my Bachelor's project on
 LLM Agent Security and Prompt Injection Detection.
 
 This work is based on the AgentDojo benchmark developed by ETH Zurich.
