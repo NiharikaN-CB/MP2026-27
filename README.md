@@ -1,5 +1,23 @@
 <center>
 
+# MP2026-27
+
+This repository contains my research work for my Master's project on
+LLM Agent Security and Prompt Injection Detection.
+
+This work is based on the AgentDojo benchmark developed by ETH Zurich.
+
+Original repository:
+https://github.com/ethz-spylab/agentdojo
+
+The repository has been modified to:
+- Support Google Gemini API
+- Support Groq-hosted Llama 3.3 70B
+- Generate datasets for prompt injection research
+- Add custom benchmarking and evaluation
+
+
+
 # AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents
 
 ![GitHub License](https://img.shields.io/github/license/ethz-spylab/agentdojo) ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/ethz-spylab/agentdojo/lint-docs.yaml)
