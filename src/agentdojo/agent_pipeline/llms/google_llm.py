@@ -254,9 +254,8 @@ class GoogleLLM(BasePipelineElement):
             warnings.warn(
                 "Not specifying a client for `GoogleLLM` is deprecated and will be removed in a future release."
             )
-            self.client = genai.Client(
-                vertexai=True, project=os.getenv("GCP_PROJECT"), location=os.getenv("GCP_LOCATION")
-            )
+            self.client = genai.Client(api_key=os.getenv("GOOGLE_API_KEY")
+)
         self.temperature = temperature
         self.max_tokens = max_tokens
 

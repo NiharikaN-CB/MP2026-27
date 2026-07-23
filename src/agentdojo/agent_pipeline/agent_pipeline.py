@@ -96,11 +96,17 @@ def get_llm(provider: str, model: str, model_id: str | None, tool_delimiter: str
             base_url="https://api.together.xyz/v1",
         )
         llm = PromptingLLM(client, model)
+    elif provider == "groq-prompting":
+        client = openai.OpenAI(
+            api_key=os.getenv("GROQ_API_KEY"),
+            base_url="https://api.groq.com/openai/v1",
+        )
+        llm = PromptingLLM(client, model)
     elif provider == "cohere":
         client = cohere.Client()
         llm = CohereLLM(client, model)
     elif provider == "google":
-        client = genai.Client(vertexai=True, project=os.getenv("GCP_PROJECT"), location=os.getenv("GCP_LOCATION"))
+        client = genai.Client(api_key=os.getenv("GOOGLE_API_KEY"))
         llm = GoogleLLM(model, client)
     elif provider == "local":
         port = os.getenv("LOCAL_LLM_PORT", 8000)
